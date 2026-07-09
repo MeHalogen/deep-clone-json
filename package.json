@@ -1,6 +1,6 @@
 {
   "name": "deep-clone-json",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Extremely fast deep cloner specialized for serializable objects and standard types.",
   "type": "module",
   "main": "./dist/index.js",
